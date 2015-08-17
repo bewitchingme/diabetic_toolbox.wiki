@@ -1,3 +1,1 @@
-.. class:: center
-
-Bewitching Me
+.. footer:: Bewitching Me
